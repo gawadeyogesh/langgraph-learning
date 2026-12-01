@@ -9,7 +9,7 @@ Run any lesson with:  `.venv\Scripts\python <file>.py`
 | 3 | `03_memory_checkpointer.py` | Checkpointers, `thread_id`, `MessagesState` (chat memory) |
 | 4 | `04_human_in_the_loop.py` | `interrupt()` + `Command(resume=...)` |
 | 5 | `05_tool_calling_agent.py` | Real LLM (Claude) + tools: the ReAct agent loop (demo mode without an API key) |
-| 6 | *(later)* | Multi-agent: supervisor routing between agents |
+| 6 | `06_multi_agent_supervisor.py` | Multi-agent: supervisor + specialist subgraphs, `Command(goto=...)`, structured output |
 
 ## Mental model
 ```
