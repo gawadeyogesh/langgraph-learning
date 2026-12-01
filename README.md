@@ -8,7 +8,7 @@ Run any lesson with:  `.venv\Scripts\python <file>.py`
 | 2 | `02_conditional_and_loops.py` | Conditional routing, loops, reducers, `stream()` |
 | 3 | `03_memory_checkpointer.py` | Checkpointers, `thread_id`, `MessagesState` (chat memory) |
 | 4 | `04_human_in_the_loop.py` | `interrupt()` + `Command(resume=...)` |
-| 5 | *(next)* | Real LLM + tools: the ReAct agent loop |
+| 5 | `05_tool_calling_agent.py` | Real LLM (Claude) + tools: the ReAct agent loop (demo mode without an API key) |
 | 6 | *(later)* | Multi-agent: supervisor routing between agents |
 
 ## Mental model
