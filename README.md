@@ -1,0 +1,25 @@
+# Learning LangGraph
+
+Run any lesson with:  `.venv\Scripts\python <file>.py`
+
+| # | File | Concept |
+|---|------|---------|
+| 1 | `01_first_graph.py` | State, nodes, edges, START/END, compile, invoke |
+| 2 | `02_conditional_and_loops.py` | Conditional routing, loops, reducers, `stream()` |
+| 3 | `03_memory_checkpointer.py` | Checkpointers, `thread_id`, `MessagesState` (chat memory) |
+| 4 | `04_human_in_the_loop.py` | `interrupt()` + `Command(resume=...)` |
+| 5 | *(next)* | Real LLM + tools: the ReAct agent loop |
+| 6 | *(later)* | Multi-agent: supervisor routing between agents |
+
+## Mental model
+```
+State  = shared dict that flows through the graph
+Node   = function(state) -> partial update
+Edge   = what runs next (fixed, or chosen by a router function)
+Reducer= how an update merges into the state (overwrite by default, or append, etc.)
+Checkpointer = saves state each step -> memory, pause/resume, time-travel
+```
+
+## Each lesson ends with a "TRY THIS" exercise. Do it before moving on.
+
+Official docs: https://docs.langchain.com/oss/python/langgraph/overview
