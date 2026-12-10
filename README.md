@@ -12,6 +12,7 @@ Run any lesson with:  `.venv\Scripts\python <file>.py`
 | 6 | `06_multi_agent_supervisor.py` | Multi-agent: supervisor + specialist subgraphs, `Command(goto=...)`, structured output |
 | 7 | `07_persistence_time_travel.py` | `SqliteSaver` (memory survives restarts), time travel: history, replay, fork |
 | 8 | `08_streaming_tokens.py` | Streaming: `get_stream_writer()`, `stream_mode="custom"`, word-by-word chat with tool status |
+| 9 | `09_parallel_branches.py` | Parallel: fan-out/fan-in, reducers for parallel writes, `Send()` map-reduce |
 
 ## Mental model
 ```
