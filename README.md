@@ -11,6 +11,7 @@ Run any lesson with:  `.venv\Scripts\python <file>.py`
 | 5 | `05_tool_calling_agent.py` | Real LLM (Claude) + tools: the ReAct agent loop (demo mode without an API key) |
 | 6 | `06_multi_agent_supervisor.py` | Multi-agent: supervisor + specialist subgraphs, `Command(goto=...)`, structured output |
 | 7 | `07_persistence_time_travel.py` | `SqliteSaver` (memory survives restarts), time travel: history, replay, fork |
+| 8 | `08_streaming_tokens.py` | Streaming: `get_stream_writer()`, `stream_mode="custom"`, word-by-word chat with tool status |
 
 ## Mental model
 ```
