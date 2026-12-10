@@ -13,6 +13,7 @@ Run any lesson with:  `.venv\Scripts\python <file>.py`
 | 7 | `07_persistence_time_travel.py` | `SqliteSaver` (memory survives restarts), time travel: history, replay, fork |
 | 8 | `08_streaming_tokens.py` | Streaming: `get_stream_writer()`, `stream_mode="custom"`, word-by-word chat with tool status |
 | 9 | `09_parallel_branches.py` | Parallel: fan-out/fan-in, reducers for parallel writes, `Send()` map-reduce |
+| 10 | `10_web_api.py` | FastAPI web API: JSON + streaming (SSE) endpoints, per-user `thread_id`, browser chat page |
 
 ## Mental model
 ```

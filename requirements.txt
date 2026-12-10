@@ -1,3 +1,5 @@
 langgraph>=1.2
 anthropic>=2.16
 langgraph-checkpoint-sqlite>=3.1
+fastapi>=0.162
+uvicorn>=0.54
