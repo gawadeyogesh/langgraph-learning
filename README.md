@@ -10,6 +10,7 @@ Run any lesson with:  `.venv\Scripts\python <file>.py`
 | 4 | `04_human_in_the_loop.py` | `interrupt()` + `Command(resume=...)` |
 | 5 | `05_tool_calling_agent.py` | Real LLM (Claude) + tools: the ReAct agent loop (demo mode without an API key) |
 | 6 | `06_multi_agent_supervisor.py` | Multi-agent: supervisor + specialist subgraphs, `Command(goto=...)`, structured output |
+| 7 | `07_persistence_time_travel.py` | `SqliteSaver` (memory survives restarts), time travel: history, replay, fork |
 
 ## Mental model
 ```
